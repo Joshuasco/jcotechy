@@ -129,6 +129,4 @@ dmypy.json
 node_modules
 
 # Secrets and editor config (auto-run tasks were used to deliver malware)
-.env
-.env.local
-.vscode/
+config.bat
